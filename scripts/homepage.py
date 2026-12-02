@@ -7,14 +7,13 @@ def claims():
          'Your exposure sits in the places that are hardest to get information out of. A power line, a '
          'pipeline or a road runs through provinces no correspondent covers. A port or a power plant can '
          'wait on a single permit from a provincial office. A loan is only as sound as the project it paid '
-         'for. Finding someone reliable in any of those places at short notice is slow and expensive. That '
-         'is the part we are built for.'),
+         'for. When something changes there, the news reaches you late, if it reaches you at all, and '
+         'finding someone reliable to ask is slow and expensive.'),
         ('02 / What we do about it', 'A collection system running down to the municipality',
-         'We run collection in the places the wires do not reach, at the level of the municipality and the town. '
-         'Local, offline and paywalled material is pulled in continuously, checked against official records, '
-         'physical data and markets, and turned into dated events with named actors. Counted over time, those '
-         'events are the signals that move ahead of a risk rather than describing it afterwards. The coverage is '
-         'running before you need it, so the answer does not begin with a search for someone reliable.'),
+         'We collect continuously, at the level of the municipality and the town. Local, offline and '
+         'paywalled material is pulled in, checked against official records, physical data and markets, and '
+         'turned into dated events with named actors. Counted over time, those events show a risk building '
+         'before it arrives. Because the coverage is already running, you get an answer the day you ask.'),
         ('03 / What we watch', 'Licensing, labour, security, politics and contract terms',
          'The five things that decide whether an asset keeps running and what it is worth. Who holds the '
          'permit and on what condition. Whether the workforce is about to stop. What is happening around '
