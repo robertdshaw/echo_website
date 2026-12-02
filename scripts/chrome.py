@@ -26,8 +26,9 @@ CHROME = {
         'privacy': 'Privacy',
         'research_mark': 'EchoFrame research',
         'top': 'Back to top',
-        'description': 'Political intelligence for oil and gas government affairs teams and distressed-debt '
-                       'investors. Explore asset-level questions, policy context, and the Venezuela programme.',
+        'description': 'Business intelligence powered by AI and built on data sourced from the ground up. For due '
+                       'diligence, public affairs, government affairs and risk management in energy, life sciences '
+                       'and finance.',
         'og_description': 'Research on political decisions and their consequences. Explore EchoFrame research, '
                           'coverage and how the work is done.',
     },
