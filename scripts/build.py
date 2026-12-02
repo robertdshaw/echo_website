@@ -396,7 +396,7 @@ def main():
         "assets/globe.svg",
         "assets/energy-horizon.png",
         "assets/hero-terminal.jpg",
-        "assets/hero-lines.jpg",
+        "assets/hero-port.jpg",
         "assets/example-evidence.jpg",
         "assets/case_upgrader.jpg",
         "assets/case_terminal.jpg",

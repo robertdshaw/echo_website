@@ -5,7 +5,7 @@ def hero():
     """The photograph hero supplied in docs/files.zip, with the image served from assets/."""
     return '''<section class="ef-hero"><div class="container">
   <div class="ef-hero-media">
-    <div class="ef-hero-photo" role="img" aria-label="Power lines and palm trees in silhouette against the sky at dusk, with the sun low behind them"></div>
+    <div class="ef-hero-photo" role="img" aria-label="A small port town at night seen from the air, its streets and quay lit, with dark water between the town and the far shore"></div>
     <svg class="ef-hero-lights" viewBox="0 0 1598 418" preserveAspectRatio="none" aria-hidden="true">
       <defs><radialGradient id="efFound"><stop offset="0" stop-color="#FFD9A8" stop-opacity="0.95"/><stop offset="0.4" stop-color="#F25120" stop-opacity="0.3"/><stop offset="1" stop-color="#F25120" stop-opacity="0"/></radialGradient></defs>
       <g class="ef-found-1"><circle cx="352" cy="300" r="40" fill="url(#efFound)"/><circle cx="352" cy="300" r="3.2" fill="#FFD9A8"/></g>
