@@ -4,12 +4,11 @@
 def claims():
     sections = [
         ('01 / The problem', 'Getting information out of remote places',
-         'Your exposure sits in the places that are hardest to get information out of. A supply chain can '
-         'start on a coffee farm in Colombia, pass through a factory in Pakistan and a port in West Africa, '
-         'and cross a dozen countries on the way. A wind or solar project can wait on a single permit from a '
-         'provincial office. A clinical trial can depend on a hospital in a town no correspondent visits. '
-         'Finding someone reliable in any of those places at short notice is slow and expensive. That is the '
-         'part we are built for.'),
+         'Your exposure sits in the places that are hardest to get information out of. A power line, a '
+         'pipeline or a road runs through provinces no correspondent covers. A port or a power plant can '
+         'wait on a single permit from a provincial office. A loan is only as sound as the project it paid '
+         'for. Finding someone reliable in any of those places at short notice is slow and expensive. That '
+         'is the part we are built for.'),
         ('02 / What we do about it', 'A collection system running down to the municipality',
          'We run collection in the places the wires do not reach, at the level of the municipality and the town. '
          'Local, offline and paywalled material is pulled in continuously, checked against official records, '
