@@ -377,7 +377,8 @@ def main():
     # Render serves existing files before redirect rules. Keep the legacy alias
     # in the checkout, but let Render redirect /site.html to the canonical home.
     published_pages = [path for path in GENERATED if path != "site.html"]
-    published_pages = published_pages + ["gmtl_survey.html"]
+    # Standalone pages copied byte for byte: not generated, not linked, not in the nav.
+    published_pages = published_pages + ["gmtl_survey.html", "venezuela-runup.html"]
     (public / "gmtl_survey.html").write_bytes((ROOT / "gmtl_survey.html").read_bytes())
     for obsolete in public.rglob("*.html"):
         if obsolete.relative_to(public).as_posix() not in published_pages:
